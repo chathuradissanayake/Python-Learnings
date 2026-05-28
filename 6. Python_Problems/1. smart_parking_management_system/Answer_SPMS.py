@@ -66,7 +66,7 @@ parking_logs=[
 },
 
 {
-"slot":"P03",
+"slot":"P03", 
 "occupied":True,
 "hours":8
 },
