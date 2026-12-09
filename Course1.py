@@ -1,4 +1,3 @@
-import utils.session
 print ("Hello world")
 print ("THIS IS CHATHURA'S LAPTOP")
 print ('HELLO "GUSTAVO"')
